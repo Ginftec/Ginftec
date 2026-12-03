@@ -2,7 +2,7 @@ Add-Type -AssemblyName system.windows.forms
 Add-Type -AssemblyName system.drawing
 
 $time = 12
-$caminho = (Get-Location).Path 
+$caminho =Get-Location
 $arq_icon = "desk.ico"
 # $arq_fundo = "oracao.png"
 $arq_fundo = "misericordia.png"
