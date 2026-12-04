@@ -2,12 +2,12 @@ Add-Type -AssemblyName system.windows.forms
 Add-Type -AssemblyName system.drawing
 
 $time = 12
-$caminho =Get-Location
+$caminho ="C:\ProgramData\SystemWinGraf\Form\msg"
 $arq_icon = "desk.ico"
 # $arq_fundo = "oracao.png"
 $arq_fundo = "misericordia.png"
-$i_fundo = Join-Path -Path $caminho -ChildPath $arq_fundo
-$i_icon = Join-Path -Path $caminho -ChildPath $arq_icon
+$i_fundo = $caminho + "\" + $arq_fundo
+$i_icon = $caminho + "\" + $arq_icon
 Write-Host $caminho
 
 $form = New-Object System.Windows.Forms.Form
