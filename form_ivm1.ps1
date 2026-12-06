@@ -12,7 +12,7 @@ Write-Host $caminho
 
 $form = New-Object System.Windows.Forms.Form
 $form.Icon = New-Object System.Drawing.Icon($i_icon)
-$form.Text = "Hora da Oracao!"
+$form.Text = "Misericordia!!!"
 $form.BackColor = [System.Drawing.Color]::FromArgb(255, 128, 0)
 $form.Size = New-Object System.Drawing.Size(270, 285)
 # $form.Location = New-Object System.Drawing.Point(10, 20)
